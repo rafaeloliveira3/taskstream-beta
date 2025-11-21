@@ -3,10 +3,12 @@ import { createRoot } from "react-dom/client";
 import { createBrowserRouter, RouterProvider } from "react-router-dom";
 import App from "./App";
 import "./index.css";
-import { KanbanVerifier } from "./presentation/screens/kanban-verifier";
+import { About, Home, KanbanVerifier } from "./presentation/screens";
 
 const router = createBrowserRouter([
-  { path: "/", element: <App /> },
+  { path: "/", element: <Home /> },
+  { path: "/new", element: <App /> },
+  { path: "/about", element: <About /> },
   { path: "/:id", element: <KanbanVerifier /> },
 ]);
 

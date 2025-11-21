@@ -13,7 +13,7 @@ export const KanbanVerifier: FC = () => {
       if (id) {
         const roomExists = await verifyRoomExists(id);
         if (!roomExists) {
-          navigate("/");
+          navigate("/new");
         } else {
           setIsRoomValid(true);
         }

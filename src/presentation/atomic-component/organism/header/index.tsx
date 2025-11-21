@@ -1,15 +1,17 @@
-import type { FC } from "react";
 import Logo from "@/assets/logo.png";
-import WbSunnyOutlinedIcon from "@mui/icons-material/WbSunnyOutlined";
+import ExitToAppIcon from "@mui/icons-material/ExitToApp";
 import SettingsOutlinedIcon from "@mui/icons-material/SettingsOutlined";
+import WbSunnyOutlinedIcon from "@mui/icons-material/WbSunnyOutlined";
+import type { FC } from "react";
+import { IconButton, LinkTextIcon } from "../../atom";
 import styles from "./styles.module.css";
-import { IconButton } from "../../atom";
 
 export const Header: FC = () => {
   return (
     <header className={styles.header}>
-      <div>
+      <div style={{ display: "flex", alignItems: "center", gap: "10px" }}>
         <img src={Logo} alt="" />
+        <LinkTextIcon text="Voltar" Icon={ExitToAppIcon} redirect="/" />
       </div>
       <div className={styles.buttonsContainer}>
         <IconButton Icon={WbSunnyOutlinedIcon} />

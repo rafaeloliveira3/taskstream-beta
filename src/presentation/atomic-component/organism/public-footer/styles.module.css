@@ -1,0 +1,14 @@
+.footer {
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+    background-color: var(--white);
+    align-items: center;
+    padding: 40px 20px;
+    border-radius: var(--radius-sm);
+}
+
+.buttonsContainer {
+    display: flex;
+    gap: var(--gap-xxl);
+}

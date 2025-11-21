@@ -4,6 +4,7 @@ import { initializeRoom, verifyRoomExists } from "./api/room";
 import "./App.css";
 import logo from "./assets/logo.png";
 import { Button, Input } from "./presentation/atomic-component/atom";
+import { PublicTemplate } from "./presentation/atomic-component/template";
 
 const App: FC = () => {
   const navigate = useNavigate();
@@ -21,44 +22,45 @@ const App: FC = () => {
     }
   };
   return (
-    <div
-      style={{
-        display: "flex",
-        height: "100%",
-        width: "100%",
-        alignItems: "center",
-        justifyContent: "center",
-      }}
-    >
+    <PublicTemplate>
       <div
         style={{
           display: "flex",
-          flexDirection: "column",
           alignItems: "center",
-          gap: "16px",
-          width: "20%",
+          flex: 1,
+          justifyContent: "center",
         }}
       >
-        <img src={logo} style={{ width: "60%" }} />
-        <h3>Seja bem-vindo ao TaskStream!</h3>
-        <span>Digite a URL desejada para seu kanban</span>
         <div
           style={{
             display: "flex",
             flexDirection: "column",
-            width: "100%",
-            gap: "8px",
+            alignItems: "center",
+            gap: "16px",
+            width: "20%",
           }}
         >
-          <Input
-            placeholder="Url do Kanban"
-            value={url}
-            onChange={(e) => setUrl(e.target.value)}
-          />
-          <Button text="Criar Quadro" onClick={handleCreateRoom} />
+          <img src={logo} style={{ width: "60%" }} />
+          <h3>Seja bem-vindo ao TaskStream!</h3>
+          <span>Digite a URL desejada para seu kanban</span>
+          <div
+            style={{
+              display: "flex",
+              flexDirection: "column",
+              width: "100%",
+              gap: "8px",
+            }}
+          >
+            <Input
+              placeholder="Url do Kanban"
+              value={url}
+              onChange={(e) => setUrl(e.target.value)}
+            />
+            <Button text="Criar Quadro" onClick={handleCreateRoom} />
+          </div>
         </div>
       </div>
-    </div>
+    </PublicTemplate>
   );
 };
 

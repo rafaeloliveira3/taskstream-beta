@@ -4,5 +4,7 @@ export * from "./input";
 export * from "./input-date";
 export * from "./input-icon";
 export * from "./input-text";
+export * from "./link-text";
+export * from "./link-text-icon";
 export * from "./select-group";
 export * from "./textarea";

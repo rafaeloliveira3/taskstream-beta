@@ -8,3 +8,14 @@
     padding: var(--padding-md);
     font-size: var(--font-size-xlarge);
 }
+
+.outlined {
+    background-color: transparent;
+    color: var(--primary);
+    border: 2px solid var(--primary);
+    border-radius: var(--radius-sm);
+    cursor: pointer;
+    width: 100%;
+    padding: var(--padding-md);
+    font-size: var(--font-size-xlarge);
+}

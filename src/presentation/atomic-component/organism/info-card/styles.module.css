@@ -1,0 +1,22 @@
+.card {
+    background: var(--white);
+    border-radius: 16px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--gap-lg);
+    padding: var(--padding-xxl) var(--padding-lg);
+    width: 100%;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.icon {
+    color: var(--primary);
+}
+
+.line {
+    width: 70%;
+    height: 1px;
+    background: var(--gray-200);
+}
